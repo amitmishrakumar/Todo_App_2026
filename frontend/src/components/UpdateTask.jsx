@@ -13,7 +13,9 @@ import { useNavigate, useParams } from 'react-router-dom';
     },[])
 
    const getTask = async(id)=>{
-    let task= await fetch(`http://localhost:3200/task/`+id);
+    let task= await fetch(`http://localhost:3200/task/`+id, {
+        credentials: 'include'
+    });
     task = await task.json()
     if(task.result){
         setTaskData(task.result)
@@ -27,7 +29,8 @@ import { useNavigate, useParams } from 'react-router-dom';
         body:JSON.stringify(taskData),
         headers:{
             'Content-Type':'Application/Json'
-        }
+        },
+        credentials: 'include'
     });
     task= await task.json()
     if(task){

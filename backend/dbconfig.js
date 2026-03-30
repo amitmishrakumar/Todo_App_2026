@@ -1,6 +1,7 @@
 // const { MongoClient } = require("mongodb");
 import { MongoClient } from "mongodb";
-const url ="mongodb+srv://webanilsidhu:12345@cluster0.dqwwk5n.mongodb.net/?retryWrites=true&w=majority&appName=Cluster0";
+const url = "mongodb+srv://amitmishra:amitmishra@cluster0.32qirai.mongodb.net/?appName=Cluster0";
+// const url = "mongodb+srv://<db_username>:<db_password>@cluster0.32qirai.mongodb.net/?appName=Cluster0"
 const dbName="node-project";
 export const collectionName="todo";
 const client= new MongoClient(url)
